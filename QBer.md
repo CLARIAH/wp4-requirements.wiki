@@ -1,0 +1,1 @@
+QBer allows one to transpose an excel file into Linked Data
