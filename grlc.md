@@ -1,0 +1,1 @@
+grlc allows you to store sparql queries, in order to share them or keep them safe in case you'd forget!
